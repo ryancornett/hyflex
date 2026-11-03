@@ -110,9 +110,9 @@ const mathCourses = [
 
     new Course(Tiers.F, Subjects.M, "- Ready to Test", "Monday", "11:15-12:00", FM_Folder, LONDON_ZOOM, `The First Five: math without a calculator.`, "img/jenniferl.webp", "Jennifer Ledford", "jennifer@laureladulted.org", CORBIN_PHONE, "a4"),
 
-    new Course(Tiers.I, Subjects.M, "#02", "Tuesday", "10:30-11:15", IM_Folder, CORBIN_ZOOM, `${IM_Overview}`, "img/erinm.webp", "Erin Moses", "erin@laureladulted.org", CORBIN_PHONE, "b3"),
+    new Course(Tiers.I, Subjects.M, "#02", "Tuesday", "10:30-11:15", IM_Folder, CORBIN_ZOOM, `${IM_Overview}${NOTE_START}No class 11/3${NOTE_END}`, "img/erinm.webp", "Erin Moses", "erin@laureladulted.org", CORBIN_PHONE, "b3"),
     
-    new Course(Tiers.I, Subjects.M, "- Ready to Test", "Tuesday", "11:15-12:00", IM_Folder, CORBIN_ZOOM, `Calculator Confidence. **NOTE: attendees can use a borrowed calculator (TI-30XS), or can access one via Android app or <a href="https://gedonline.org/ged2015/calculator/calculator.html" target="_blank" style="font-weight:bold;">here</a>.`, "img/erinm.webp", "Erin Moses", "erin@laureladulted.org", CORBIN_PHONE, "b4"),
+    new Course(Tiers.I, Subjects.M, "- Ready to Test", "Tuesday", "11:15-12:00", IM_Folder, CORBIN_ZOOM, `Calculator Confidence. **NOTE: attendees can use a borrowed calculator (TI-30XS), or can access one via Android app or <a href="https://gedonline.org/ged2015/calculator/calculator.html" target="_blank" style="font-weight:bold;">here</a>.${NOTE_START}No class 11/3${NOTE_END}`, "img/erinm.webp", "Erin Moses", "erin@laureladulted.org", CORBIN_PHONE, "b4"),
 
     new Course(Tiers.I, Subjects.M, "#03", "Tuesday", "5:30-6:15", IM_Folder, CLAY_ZOOM, `${IM_Overview}`, "img/rodneyl.webp", "Rodney Lipps", "rodney@laureladulted.org", CLAY_PHONE, "b11"),
 
