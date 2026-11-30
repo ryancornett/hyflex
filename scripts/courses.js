@@ -170,10 +170,10 @@ function generateSubjectDiv(subject, container, parent) {
     parent.innerHTML = "";
     // COMMENT OUT ANNOUNCEMENT BELOW WHEN NOT IN USE
 
-    const announcement = document.createElement('h4');
-    announcement.classList.add('announcement');
-    announcement.textContent = "No classes Thursday, November 26. Happy Thanksgiving!";
-    parent.appendChild(announcement);
+    // const announcement = document.createElement('h4');
+    // announcement.classList.add('announcement');
+    // announcement.textContent = "No classes Thursday, November 26. Happy Thanksgiving!";
+    // parent.appendChild(announcement);
 
     // COMMENT OUT ANNOUNCEMENT ABOVE WHEN NOT IN USE
 
